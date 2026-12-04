@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#073e2e" />
+    <meta
+      name="description"
+      content="KURIO imagine une nouvelle façon de découvrir des sujets inattendus, de se divertir et d'explorer librement sa curiosité. Projet Epitech en conception."
+    />
+    <meta property="og:title" content="KURIO — La découverte au rythme de votre curiosité" />
+    <meta
+      property="og:description"
+      content="Des découvertes inattendues, à votre rythme. Découvrez la vision du projet KURIO."
+    />
+    <meta property="og:image" content="assets/kurio-banner.png" />
+    <title>KURIO - La découverte au rythme de votre curiosité</title>
+    <link rel="icon" href="assets/kurio-logo.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <a class="brand" href="#accueil" aria-label="KURIO, retour à l'accueil">
+        <img src="assets/kurio-logo.png" alt="KURIO" width="160" height="54" />
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navigation"
+        aria-label="Afficher le menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="#vision">La vision</a><a href="#explorer">Explorer</a
+        ><a href="#projet">Le projet</a>
+        <a class="nav-cta" href="#rejoindre">Rejoindre KURIO <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main id="contenu">
+      <section class="hero" id="accueil" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> UN PROJET POUR LES ESPRITS CURIEUX</p>
+          <h1 id="hero-title">Et si la curiosité devenait <em>un réflexe&nbsp;?</em></h1>
+          <p class="hero-lead">
+            Une découverte inattendue. Une vidéo qui intrigue. Une idée à explorer. KURIO imagine un
+            espace où l'on se divertit tout en nourrissant sa curiosité sans parcours imposé.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#vision"
+              >Découvrir notre vision <span aria-hidden="true">↗</span></a
+            ><a class="text-link" href="#projet"
+              >Un projet en construction <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <p class="hero-disclaimer">Concept en phase de conception - Application non disponible</p>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="assets/kurio-banner.png"
+            alt="Bannière KURIO : logo, livre ouvert lumineux et illustrations autour des sciences, de l'informatique et de la découverte."
+            width="1672"
+            height="941"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+      <section class="ticker" aria-label="Thématiques">
+        <div>
+          SCIENCES <span>✳</span> CULTURE GÉNÉRALE <span>✳</span> INFORMATIQUE
+          <span>✳</span> PHILOSOPHIE <span>✳</span> SAVOIR-FAIRE <span>✳</span> DÉCOUVERTE
+          <span>✳</span>
+        </div>
+      </section>
+      <section class="section vision" id="vision">
+        <div class="section-intro">
+          <p class="eyebrow">01 / NOTRE VISION</p>
+          <h2>On ne sait pas toujours <em>ce qu'on veut découvrir.</em></h2>
+        </div>
+        <div class="vision-content">
+          <p>
+            Parfois, il suffit d'une question, d'une image ou d'une conversation pour s'intéresser à
+            un sujet qu'on n'aurait jamais recherché soi-même.
+          </p>
+          <p>
+            <strong>KURIO veut faire une place à ces surprises.</strong> Une expérience pensée pour
+            explorer des connaissances variées, simplement, à son rythme et pour le plaisir.
+          </p>
+          <div class="quote">« La découverte au rythme de votre curiosité. »</div>
+        </div>
+      </section>
+      <section class="section discovery" id="explorer">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 / LES PISTES EXPLORÉES</p>
+            <h2>Une curiosité.<br /><em>Mille chemins.</em></h2>
+          </div>
+          <p>Nous explorons plusieurs façons de découvrir, sans imposer un seul format.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature feature-lime">
+            <span class="feature-index">01</span>
+            <div class="feature-symbol" aria-hidden="true">✦</div>
+            <h3>Se laisser surprendre</h3>
+            <p>Des propositions variées, avec une place pour l'inattendu et l'aléatoire.</p>
+          </article>
+          <article class="feature feature-cream">
+            <span class="feature-index">02</span>
+            <div class="feature-symbol" aria-hidden="true">▶</div>
+            <h3>Découvrir avec plaisir</h3>
+            <p>Des vidéos courtes et des contenus illustrés, accessibles même pendant une pause.</p>
+          </article>
+          <article class="feature feature-green">
+            <span class="feature-index">03</span>
+            <div class="feature-symbol" aria-hidden="true">↗</div>
+            <h3>Aller plus loin… ou pas</h3>
+            <p>Approfondir un sujet si l'envie vient, sans obligation ni parcours scolaire.</p>
+          </article>
+        </div>
+        <p class="note">
+          Ces expériences sont des orientations envisagées : elles seront confrontées à des retours
+          utilisateurs avant d'être développées.
+        </p>
+      </section>
+      <section class="section topics" aria-labelledby="topics-title">
+        <p class="eyebrow">03 / LES UNIVERS À EXPLORER</p>
+        <h2 id="topics-title">Et aujourd'hui, <em>on découvre quoi&nbsp;?</em></h2>
+        <div class="topic-grid">
+          <span>🪐 <b>Sciences</b></span
+          ><span>◈ <b>Culture générale</b></span
+          ><span>⌘ <b>Informatique</b></span
+          ><span>◉ <b>Philosophie</b></span
+          ><span>✺ <b>Compétences pratiques</b></span>
+        </div>
+      </section>
+      <section class="section project" id="projet">
+        <div class="project-mark" aria-hidden="true">?</div>
+        <div>
+          <p class="eyebrow">04 / OÙ EN EST KURIO ?</p>
+          <h2>Une idée ambitieuse.<br /><em>Un projet en construction.</em></h2>
+          <p>
+            KURIO est un projet de fin d'études porté par trois étudiants Epitech. Nous sommes en
+            phase de conception : nous étudions les usages, les alternatives existantes et la
+            faisabilité de l'expérience.
+          </p>
+          <p>
+            Nous n'annonçons ni date de sortie ni fonctionnalités définitives. Notre priorité :
+            vérifier que cette manière de découvrir répond à une véritable envie.
+          </p>
+        </div>
+      </section>
+      <section class="section join" id="rejoindre">
+        <div>
+          <p class="eyebrow">05 / REJOINDRE L'AVENTURE</p>
+          <h2>Curieux de construire <em>la suite&nbsp;?</em></h2>
+          <p>Nous étudions des profils complémentaires pour faire évoluer KURIO.</p>
+          <p class="join-note">Les modalités de candidature seront précisées ultérieurement.</p>
+        </div>
+        <div class="join-art">
+          <img
+            src="assets/kurio-logo.png"
+            alt="Logo officiel KURIO avec sa mascotte et sa loupe"
+            loading="lazy"
+            width="2048"
+            height="682"
+          />
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>© 2026 KURIO - Projet étudiant Epitech</span><a href="#accueil">Retour en haut ↑</a
+      ><span>La découverte au rythme de votre curiosité.</span>
+    </footer>
+  </body>
+</html>
